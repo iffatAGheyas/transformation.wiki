@@ -3,4 +3,5 @@
 ![image](https://github.com/user-attachments/assets/88b57a4e-f493-4951-9e99-d79e7f20e2a2)
 ![image](https://github.com/user-attachments/assets/e3d23d55-b498-4d5c-8f48-4eeb6546ff4a)
 [📐 Homogeneous Coordinates (for Matrix Multiplication)](https://github.com/iffatAGheyas/transformation/wiki/Homogeneous-Coordinates)
+![image](https://github.com/user-attachments/assets/366d57de-c243-4e80-94fd-b19df5000f30)
 
