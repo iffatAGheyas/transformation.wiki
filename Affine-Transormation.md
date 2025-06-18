@@ -9,3 +9,5 @@
 ![image](https://github.com/user-attachments/assets/a18d0b3f-3666-456f-9ead-e1730862b64b)
 ![image](https://github.com/user-attachments/assets/a1a9de77-f1ea-47de-922c-fbde0b9cd527)
 ![image](https://github.com/user-attachments/assets/4272df37-30c4-4039-9940-7644a8bedbf7)
+**A Python script that uses a 3×3 affine transformation matrix (in homogeneous coordinates) to transform an image **
+![image](https://github.com/user-attachments/assets/58d716e7-b949-498e-b6aa-d628d28b6b76)
