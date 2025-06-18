@@ -5,3 +5,4 @@
 [📐 Homogeneous Coordinates (for Matrix Multiplication)](https://github.com/iffatAGheyas/transformation/wiki/Homogeneous-Coordinates)
 ![image](https://github.com/user-attachments/assets/366d57de-c243-4e80-94fd-b19df5000f30)
 
+![image](https://github.com/user-attachments/assets/d5cf4695-a666-441a-8205-bb28640968ec)
